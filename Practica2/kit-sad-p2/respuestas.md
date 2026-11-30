@@ -9,12 +9,25 @@ Desde la calle: `./lab.sh cliente` y dentro `nmap -Pn -p 22,80,443,5432,8080 198
 ```text
 (pega aquí la salida de nmap)
 ```
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-11-30 17:21 UTC
+Nmap scan report for sad-p2-fw.sad-p2_calle (198.51.100.254)
+Host is up (0.00012s latency).
+
+PORT     STATE    SERVICE
+22/tcp   filtered ssh
+80/tcp   open     http
+443/tcp  open     https
+5432/tcp filtered postgresql
+8080/tcp filtered http-proxy
+MAC Address: 72:84:07:1C:C5:ED (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 1.32 seconds
 
 ## Bloque A · El contador
 
 Después de `./lab.sh comprobar`, mira `./lab.sh ver`. ¿Cuántos paquetes lleva el contador de A6? ¿Quién los ha mandado?
 
->
+>iifname "dmz" oifname "lan" counter packets 15 bytes 900 drop # handle 17, esta es la linea que sale lo que nos pide, el contador coge 15 paquetees y los ha mandado la dmz, en nuestro caso es la tienda.
 
 ## Bloque B · La prueba del cifrado
 
