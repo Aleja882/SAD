@@ -37,10 +37,21 @@ En el firewall (`./lab.sh fw`): `tcpdump -ni wan host 198.51.100.62 -c 6`. Mient
 ```text
 (pega aquí la salida de tcpdump)
 ```
+tcpdump: verbose output suppressed, use -v[v]... for full protocol decode
+listening on wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+19:35:37.042388 IP 198.51.100.62.48510 > 198.51.100.254.51820: UDP, length 32
+19:35:42.161541 ARP, Request who-has 198.51.100.254 tell 198.51.100.62, length 28
+19:35:42.161638 ARP, Reply 198.51.100.254 is-at 72:84:07:1c:c5:ed, length 28
+19:35:49.179708 IP 198.51.100.62.48510 > 198.51.100.254.51820: UDP, length 96
+19:35:49.180620 IP 198.51.100.254.51820 > 198.51.100.62.48510: UDP, length 96
+19:35:49.181553 IP 198.51.100.62.48510 > 198.51.100.254.51820: UDP, length 96
+6 packets captured
+6 packets received by filter
+0 packets dropped by kernel
 
 En dos líneas: ¿qué se ve por la calle y qué NO se ve?
 
->
+>Veo que pasa un paquete UDP por el puerto 51820 pero no se ve el contenido por que como la vpn esta levantada cifra el mensaje.
 
 ## Bloque C · Para la defensa (C4)
 
