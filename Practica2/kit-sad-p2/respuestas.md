@@ -68,4 +68,6 @@ Nota del análisis **antes** de bastionar (D0):
 
 Nota **después** (D4). ¿Por qué no llega a 100? ¿Significa que el servidor sigue inseguro? Comenta un aviso que siga saliendo.
 
->
+>Nota del servidor (hardening index): 61 / 100, no esta al cien por que no es todo lo que puede hacerse, es decir; se ha aumentado el nivel de seguridad pero no esta "perfecto"
+
+#Sugerencias de lo que se toca en el bloque D (SSH, Nginx): HTTP-6710 · Add HTTPS to nginx virtual hosts for enhanced protection of sensitive data and privacy
